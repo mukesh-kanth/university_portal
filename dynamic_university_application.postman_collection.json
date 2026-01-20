@@ -1,0 +1,27 @@
+{
+	"info": {
+		"_postman_id": "7a8c2071-d2c6-429d-b859-6f20ee4959e7",
+		"name": "Dynamic University Application API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49281735",
+		"_collection_link": "https://mukeshkanth17-6440677.postman.co/workspace/mukeshkanth17's-Workspace~02f5eaef-b3cc-4e04-8d92-88955dff066b/collection/49281735-7a8c2071-d2c6-429d-b859-6f20ee4959e7?action=share&source=collection_link&creator=49281735"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Post",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
